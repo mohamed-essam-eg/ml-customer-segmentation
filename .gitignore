@@ -1,0 +1,5 @@
+# Dataset and saved artifacts: the notebooks load the data themselves
+online_retail.csv
+*.xlsx
+*.joblib
+*.pkl
