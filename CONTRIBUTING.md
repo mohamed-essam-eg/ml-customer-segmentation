@@ -15,14 +15,14 @@ One branch per person, named `part-N-firstname`:
 
 ## What you may change
 
-- Your own notebook or file.
+- Your own file under `docs/`, the one named after your part.
 - Your own row in the README team table.
 
-Nothing else: no one else's notebook, no README prose, no other rows.
+Nothing else: no one else's docs file, no notebooks, no README prose, no other rows.
 
 ## Pull request title
 
-`Part N — <title>`, for example `Part 1 — Data cleaning and exploratory analysis`.
+`Part N — <title>`, for example `Part 1 — Data and cleaning`.
 
 ## Rules
 
