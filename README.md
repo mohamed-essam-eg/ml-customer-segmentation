@@ -8,10 +8,10 @@ We segment the customers of a UK-based online gift retailer by their purchasing 
 
 | # | Deliverable | File | Status |
 |---|-------------|------|--------|
-| 1 | Customer segmentation: cleaning, RFM features, K-Means tuned with `GridSearchCV`, comparison of five clustering algorithms, segment profiles and business recommendations | `notebooks/01_customer_segmentation.ipynb` | Complete |
-| 2 | Repeat-purchase classification: predicting whether a customer buys again | `notebooks/02_repeat_purchase_classification.ipynb` | In progress |
+| 1 | Segments the retailer's customers into two groups by RFM and compares five clustering algorithms | `notebooks/01_customer_segmentation.ipynb` | Done |
+| 2 | Predicts whether a customer makes a repeat purchase and compares seven classifiers | `notebooks/02_repeat_purchase_classification.ipynb` | Done |
 
-The clustering notebook runs end to end on Google Colab with nothing installed, and locally after `pip install pandas numpy scikit-learn matplotlib seaborn ipywidgets joblib openpyxl`.
+Both notebooks run end to end on Google Colab with nothing installed, and locally after `pip install pandas numpy scikit-learn matplotlib seaborn ipywidgets joblib openpyxl`.
 
 ## Team
 
