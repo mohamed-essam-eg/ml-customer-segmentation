@@ -15,17 +15,17 @@ Both notebooks run end to end on Google Colab with nothing installed, and locall
 
 ## Team
 
-| # | Member | Part |
-|---|--------|------|
-| 1 | Mohamed Hussein | Dataset acquisition, cleaning and transaction-level exploratory analysis (sections 2 to 5) |
-| 2 | Mohamed Essam | RFM feature construction, outlier treatment and scaling (sections 6 to 9) |
-| 3 | Abdullah Hamada | K-Means tuning, comparison of the clustering algorithms and final model selection (sections 10 to 13, 17 to 19) |
-| 4 | Abdelaziz Ahmed | Segment profiles, business recommendations and the interactive segment predictor (sections 14 to 16, 21 to 22) |
-| 5 | Basant Saleh | Classification notebook: repeat-purchase prediction |
-| 6 | Mariam Mohamed | Report, presentation and the project conclusion (section 23) |
+| # | Member | Part | Sections |
+|---|--------|------|----------|
+| 1 | Mohamed Hussein | Data and cleaning | Clustering 1 to 5, classification 1 to 4 |
+| 2 | Mohamed Essam | Features and preprocessing | Clustering 6 to 9, classification 5 to 7 |
+| 3 | Abdullah Hamada | Models and tuning | Clustering 10 to 12, classification 8 to 9 |
+| 4 | Abdelaziz Ahmed | Selection and evaluation | Clustering 13, 16, 19 and 20; classification 10 to 11 |
+| 5 | Basant Saleh | Interpretation and business | Clustering 14 to 15, classification 12 to 13 |
+| 6 | Mariam Mohamed | Bonus and report | Clustering 17 to 18 and 21 to 23, classification 14 to 15 |
 
 ## Working on the project
 
-See [CONTRIBUTING.md](CONTRIBUTING.md): one branch per person named `part-N-firstname`, edit only your own notebook or file, pull request title `Part N — <title>`.
+Each member writes up their part in their own file under `docs/`, named after their part. See [CONTRIBUTING.md](CONTRIBUTING.md): one branch per person named `part-N-firstname`, edit only your own `docs/` file and your own row above, pull request title `Part N — <title>`.
 
 The dataset and the fitted artifacts are not committed. Both notebooks load the dataset themselves, and `.gitignore` keeps `online_retail.csv`, `*.xlsx`, `*.joblib` and `*.pkl` out of the repository.
